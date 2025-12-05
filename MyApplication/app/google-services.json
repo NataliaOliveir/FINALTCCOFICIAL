@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "170493725176",
+    "firebase_url": "https://projetofinal-nati-001-8bf2a-default-rtdb.firebaseio.com",
+    "project_id": "projetofinal-nati-001-8bf2a",
+    "storage_bucket": "projetofinal-nati-001-8bf2a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:170493725176:android:10155eb7ede33e30666e0d",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSVKjIOQ1qpLbqNMtkiq_fwqg43cx80Qs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
